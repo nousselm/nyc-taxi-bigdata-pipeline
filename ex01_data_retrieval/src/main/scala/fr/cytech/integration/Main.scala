@@ -38,6 +38,7 @@ object Main {
       .mode("overwrite")
       .parquet("s3a://nyc-raw/yellow_tripdata_2025-06")
 
+
     spark.stop()
   }
 
